@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.env
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+*.log
+~$*
+.DS_Store
+Thumbs.db
+annonces.csv.gz
+listings*.csv
+listings*.csv.gz
