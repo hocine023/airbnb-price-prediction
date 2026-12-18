@@ -1,0 +1,5 @@
+zone,fichier,debut,fin,brut,doublons,prix_absent_ou_invalide,devise_non_confirmee,mensuel_ou_inconnu,capacite_invalide,retenu,colonnes,sha256,prix_non_concordants
+Lyon,listings.csv,2026-09-19,2026-09-19,9201,0,4132,0,463,0,4606,90,395aadbddd70460c68d69b262064b4e8c740501c68fbb76f247f15d5cad4dc6e,0
+Paris,listings (2).csv.gz,2026-09-17,2026-09-24,77149,0,33612,531,5950,0,37056,90,3285e5096c1869a684d5e65eb38526f07aa16bdc41cd76686feba8a2b78bd019,0
+Bordeaux Métropole,listings(1).csv,2026-09-19,2026-09-19,12063,0,4341,0,476,0,7246,90,0790cb6c505f18c455f29776362366ab6e00bf64fb902e5be43783590ff8c1c5,0
+Pays basque,listings(2).csv,2026-09-19,2026-09-20,11785,0,3427,3,191,0,8164,90,bbc6c4961a7911b34cb366887f4815ee45c055da3d6d21fe3b4ce8e529fe2a0b,0

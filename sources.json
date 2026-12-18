@@ -1,0 +1,6 @@
+{
+  "Lyon": ["listings.csv", "3e Arrondissement"],
+  "Paris": ["listings (2).csv.gz", "Popincourt"],
+  "Bordeaux Métropole": ["listings(1).csv", "Centre ville (Bordeaux)"],
+  "Pays basque": ["listings(2).csv", "Biarritz"]
+}
