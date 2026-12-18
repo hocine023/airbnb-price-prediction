@@ -1,0 +1,5 @@
+zone,last_scraped,latitude,longitude,property_type,room_type,accommodates,bathrooms,bedrooms,beds,price,minimum_nights,availability_365,review_scores_rating,reviews_per_month,quartier,dispo,wifi,cuisine,ascenseur,climatisation,parking,piscine,balcon,travail,famille,groupe
+Bordeaux Métropole,0,0,0,0,0,0,8,17,139,0,65,0,794,794,0,0,0,0,0,0,0,0,0,0,0,0
+Lyon,0,0,0,0,0,0,6,1,100,0,64,0,459,459,0,0,0,0,0,0,0,0,0,0,0,0
+Paris,0,0,0,0,0,0,42,10,1171,0,72,0,5469,5469,0,0,0,0,0,0,0,0,0,0,0,0
+Pays basque,0,0,0,0,0,0,1,16,89,0,37,0,540,540,0,0,0,0,0,0,0,0,0,0,0,0

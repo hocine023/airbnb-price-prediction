@@ -1,0 +1,89 @@
+colonne,type,absences,zone
+id,string,0,Lyon
+last_scraped,object,0,Lyon
+host_id,string,0,Lyon
+neighbourhood_cleansed,object,0,Lyon
+latitude,float64,0,Lyon
+longitude,float64,0,Lyon
+property_type,object,0,Lyon
+room_type,object,0,Lyon
+accommodates,int64,0,Lyon
+bathrooms,float64,9201,Lyon
+bathrooms_text,object,8,Lyon
+bedrooms,float64,3,Lyon
+beds,float64,134,Lyon
+amenities,object,0,Lyon
+price,object,4132,Lyon
+price_quote_price_per_night,float64,4132,Lyon
+price_quote_raw,object,3850,Lyon
+minimum_nights,float64,64,Lyon
+has_availability,object,48,Lyon
+availability_365,int64,0,Lyon
+review_scores_rating,float64,1680,Lyon
+reviews_per_month,float64,1680,Lyon
+id,string,0,Paris
+last_scraped,object,0,Paris
+host_id,string,0,Paris
+neighbourhood_cleansed,object,0,Paris
+latitude,float64,0,Paris
+longitude,float64,0,Paris
+property_type,object,0,Paris
+room_type,object,0,Paris
+accommodates,int64,0,Paris
+bathrooms,float64,77149,Paris
+bathrooms_text,object,49,Paris
+bedrooms,float64,25,Paris
+beds,float64,2456,Paris
+amenities,object,0,Paris
+price,object,33612,Paris
+price_quote_price_per_night,float64,34143,Paris
+price_quote_raw,object,29078,Paris
+minimum_nights,float64,118,Paris
+has_availability,object,1349,Paris
+availability_365,int64,0,Paris
+review_scores_rating,float64,15396,Paris
+reviews_per_month,float64,15396,Paris
+id,string,0,Bordeaux Métropole
+last_scraped,object,0,Bordeaux Métropole
+host_id,string,0,Bordeaux Métropole
+neighbourhood_cleansed,object,0,Bordeaux Métropole
+latitude,float64,0,Bordeaux Métropole
+longitude,float64,0,Bordeaux Métropole
+property_type,object,0,Bordeaux Métropole
+room_type,object,0,Bordeaux Métropole
+accommodates,int64,0,Bordeaux Métropole
+bathrooms,float64,12063,Bordeaux Métropole
+bathrooms_text,object,8,Bordeaux Métropole
+bedrooms,float64,19,Bordeaux Métropole
+beds,float64,203,Bordeaux Métropole
+amenities,object,0,Bordeaux Métropole
+price,object,4341,Bordeaux Métropole
+price_quote_price_per_night,float64,4341,Bordeaux Métropole
+price_quote_raw,object,3977,Bordeaux Métropole
+minimum_nights,float64,65,Bordeaux Métropole
+has_availability,object,75,Bordeaux Métropole
+availability_365,int64,0,Bordeaux Métropole
+review_scores_rating,float64,1809,Bordeaux Métropole
+reviews_per_month,float64,1809,Bordeaux Métropole
+id,string,0,Pays basque
+last_scraped,object,0,Pays basque
+host_id,string,0,Pays basque
+neighbourhood_cleansed,object,0,Pays basque
+latitude,float64,0,Pays basque
+longitude,float64,0,Pays basque
+property_type,object,0,Pays basque
+room_type,object,0,Pays basque
+accommodates,int64,0,Pays basque
+bathrooms,float64,11785,Pays basque
+bathrooms_text,object,1,Pays basque
+bedrooms,float64,19,Pays basque
+beds,float64,153,Pays basque
+amenities,object,0,Pays basque
+price,object,3427,Pays basque
+price_quote_price_per_night,float64,3430,Pays basque
+price_quote_raw,object,2521,Pays basque
+minimum_nights,float64,40,Pays basque
+has_availability,object,43,Pays basque
+availability_365,int64,0,Pays basque
+review_scores_rating,float64,981,Pays basque
+reviews_per_month,float64,981,Pays basque
