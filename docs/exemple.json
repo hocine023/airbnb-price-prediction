@@ -1,0 +1,19 @@
+{
+  "zone": "Paris",
+  "quartier": "Popincourt",
+  "room_type": "Logement entier",
+  "famille": "Appartement",
+  "accommodates": 2,
+  "bedrooms": 1,
+  "beds": 1,
+  "bathrooms": 1,
+  "minimum_nights": 2,
+  "wifi": true,
+  "cuisine": true,
+  "ascenseur": false,
+  "climatisation": false,
+  "parking": false,
+  "piscine": false,
+  "balcon": false,
+  "travail": false
+}
