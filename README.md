@@ -2,7 +2,7 @@
 
 Quel prix afficher pour un logement qui n’a encore reçu aucun avis ? Nuitée estime un tarif par nuit en euros et le situe parmi les annonces du secteur. Le service couvre Paris, Lyon, Bordeaux Métropole et le Pays basque. Les données décrivent les prix affichés entre le 17 et le 24 septembre 2026.
 
-[Présentation PDF](slides/Nuitee_V2.pdf) · [PowerPoint avec notes](slides/Nuitee_V2.pptx) · [Architecture et données](docs/ARCHITECTURE.md) · 
+[Présentation PDF](slides/Nuitee_V2.pdf) · [PowerPoint avec notes](slides/Nuitee_V2.pptx) · [Audit de départ](docs/AUDIT.md) · [Architecture et données](docs/ARCHITECTURE.md) · [Soutenance](docs/SOUTENANCE.md)
 
 ![Accueil de Nuitée avec accès à l’estimation et aux médianes de marché](docs/captures/accueil.png)
 
@@ -51,7 +51,7 @@ Les trois notebooks contiennent déjà les tableaux, les interprétations et 19 
 
 | Responsable | Travail | Sortie |
 |---|---|---|
-| [Hocine](docs/Houcine.md) | [01 · Nettoyage](notebooks/01_data_cleaning.ipynb) | Table locale et bilan des exclusions |
+| [Houcine](docs/Houcine.md) | [01 · Nettoyage](notebooks/01_data_cleaning.ipynb) | Table locale et bilan des exclusions |
 | [Nassim](docs/Nassim.md) | [02 · Analyse descriptive](notebooks/02_eda.ipynb) | 13 figures et 413 sélections de marché |
 | [Baptiste](docs/Baptiste.md) | [03 · Apprentissage](notebooks/03_machine_learning.ipynb) | 13 candidats, comparaison, modèle et métadonnées |
 | [Anass](docs/Anass.md) | [FastAPI](backend/) et [interface](frontend/) | Quatre vues, documentation et tests |
@@ -101,3 +101,9 @@ La suite contient 18 tests. Le contrôle des véritables hôtes requiert la tabl
 .\.venv\Scripts\python.exe -m playwright install chromium
 .\.venv\Scripts\python.exe tests\navigateur.py
 ```
+
+## Travail en équipe et remise
+
+Suivre le [planning GitHub et les commandes PowerShell](docs/GITHUB.md). Chaque membre relit, adapte et vérifie son lot avant de l’envoyer depuis son compte. Après validation collective et contrôle de l’accès du professeur, un membre dépose dans Teams le lien vers la racine du dépôt.
+
+Les données brutes et les observations individuelles sont exclues par `.gitignore`. Le dépôt contient les agrégats de marché, les sorties des notebooks et le modèle de démonstration. La photographie d’accueil est une illustration de synthèse indépendante des annonces. Les chiffres proviennent des quatre exports [Inside Airbnb](https://insideairbnb.com/get-the-data/) fournis au groupe.
