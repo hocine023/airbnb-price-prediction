@@ -8,8 +8,7 @@ router = APIRouter(prefix="/api")
 def sante(request: Request):
     """Vérifier le chargement du modèle et des agrégats."""
     s = request.app.state.service
-    return {"etat":"ok","version":s.meta['version'],"modele":s.meta['nom'],"periode":{"debut":min(v["debut"] for v in s.marche["zones"].values()),
-                                                                                "fin":max(v["fin"] for v in s.marche["zones"].values())}}
+    return {"etat":"ok","version":s.meta['version'],"modele":s.meta['nom'],"periode":s.marche['periode']}
 
 
 @router.get("/zones")
