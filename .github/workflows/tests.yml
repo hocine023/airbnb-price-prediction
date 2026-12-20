@@ -1,0 +1,38 @@
+name: Vérification du dépôt
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Vérifier les sorties des trois notebooks
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+
+          notebooks = sorted(Path('notebooks').glob("*.ipynb"))
+          assert len(notebooks) == 3
+          for chemin in notebooks:
+              contenu = json.loads(chemin.read_text(encoding="utf-8"))
+              cellules = [c for c in contenu["cells"] if c['cell_type']=="code"]
+              sorties = [r for c in cellules for r in c["outputs"]]
+              assert cellules and all(c["execution_count"] is not None for c in cellules)
+              assert not any(r["output_type"]=="error" for r in sorties)
+              figures = sum("image/png" in r.get("data",{}) for r in sorties)
+              assert figures > 0
+              print(chemin.name, len(cellules), "cellules exécutées,", figures, "figures")
+          PY
